@@ -48,7 +48,9 @@ h1 {
 
 /* TASK 7: Make links change colour when the mouse is over them.
    Use any colour you like. */
-
+a:hover {
+    color: red;
+}
 
 
 /* TASK 8: Add a comment of your own above one of your rules,
