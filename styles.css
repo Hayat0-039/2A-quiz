@@ -55,3 +55,7 @@ a:hover {
 
 /* TASK 8: Add a comment of your own above one of your rules,
    saying what that rule does. */
+body {
+    color: #333333;
+    font-family: Helvetica, Arial, sans-serif;
+}
